@@ -24,13 +24,13 @@
 typedef struct  s_ewan {
     char        *school;     // "42 Nice"
     char        *location;   // "Nice, France"
-    char        **languages; // { "C", "C++", "Vue/Nuxt", "TypeScript", NULL }
-    char        *interests;  // "systems programming, graphics, web"
+    char        **languages; // { "C", "C++", "Vue/Nuxt", "TypeScript", "Swift", NULL }
+    char        *interests;  // "systems programming, graphics, IOS, web"
     bool        open_to_work;// true
 }               t_ewan;
 ```
 
-I'm a student at **42 Nice**, passionate about low-level systems programming and building things from scratch — whether that's a shell, a raycasting engine, or a full-stack web app.
+I'm a student at **42 Nice**, passionate about low-level systems programming, web and mobile application. I like building things from scratch — whether that's a shell, a raycasting engine, or a full-stack web app.
 
 ---
 
@@ -48,6 +48,11 @@ I'm a student at **42 Nice**, passionate about low-level systems programming and
 ![Javascript](https://img.shields.io/badge/JavaScript-black?style=flat-square&logo=javascript)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-black?style=flat-square&logo=tailwindcss)
 
+**Mobile**
+![Swift](https://img.shields.io/badge/Swift-black?style=flat-square&logo=swift)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-black?style=flat-square&logo=swift)
+![iOS](https://img.shields.io/badge/iOS-black?style=flat-square&logo=apple)
+
 **Tools**
 ![Linux](https://img.shields.io/badge/Linux-black?style=flat-square&logo=linux)
 ![Git](https://img.shields.io/badge/Git-black?style=flat-square&logo=git)
@@ -57,21 +62,26 @@ I'm a student at **42 Nice**, passionate about low-level systems programming and
 
 ## 〉featured projects
 
+### 📱 [Tuxifty](https://github.com/Wawaann/Tuxifty)
+> *A native iOS application for exploring public 42 student profiles*
+
+A SwiftUI application connected to the official 42 API. It lets users search for students and explore their cursus progress, skills, completed projects, and achievements through a modern native interface.
+
+`Swift` `SwiftUI` `MVVM` `REST API` `OAuth 2.0`
+
+### 🏓 [Pawng](https://github.com/Wawaann/Pawng)
+> *A secure, containerized full-stack platform built around online multiplayer Pong*
+
+A real-time web application developed as the final project of the 42 common core. It combines multiplayer Pong, user accounts, OAuth authentication, two-factor authentication, profiles, statistics, match history, chat, and social features.
+
+`JavaScript` `TypeScript` `Vue.js` `Fastify` `WebSockets` `Docker` `Nginx` `SQLite` `Microservices`
+
 ### 🧱 [Cub3D](https://github.com/Wawaann/Cub3D)
 > *A 3D raycasting engine in C, inspired by Wolfenstein 3D*
 
 Built from scratch using raycasting math — renders a pseudo-3D maze with textures, enemy AI, doors & keys, and a minimap. No game engine, no shortcuts.
 
-`C` `MiniLibX` `Raycasting` `42`
-
----
-
-### ⚔️ [KnightOfAshes](https://github.com/Wawaann/KnightOfAshes)
-> *A Dark Souls-inspired platformer in C*
-
-A side-scrolling platformer with Dark Souls aesthetics, built entirely in C with MiniLibX.
-
-`C` `Game Dev` `MiniLibX`
+`C` `MiniLibX` `Raycasting`
 
 ---
 
@@ -81,24 +91,6 @@ A side-scrolling platformer with Dark Souls aesthetics, built entirely in C with
 A mathematical visualization demonstrating fractal geometry through iterative point distribution inside a triangle (Sierpinski-like).
 
 `C++` `Mathematics` `Fractals`
-
----
-
-### 📡 [Minitalk](https://github.com/Wawaann/Minitalk)
-> *Client-server communication via UNIX signals*
-
-A communication protocol that transmits strings bit by bit using only `SIGUSR1` and `SIGUSR2` — because why use sockets when signals exist?
-
-`C` `UNIX Signals` `IPC` `42`
-
----
-
-### 🏔️ [MountainPassion](https://github.com/Wawaann/MountainPassion)
-> *A full website built with Nuxt.js & Tailwind*
-
-A modern, responsive website — my first foray into the Vue/Nuxt ecosystem with TypeScript and Tailwind.
-
-`Vue` `Nuxt 3` `TypeScript` `Tailwind`
 
 ---
 
